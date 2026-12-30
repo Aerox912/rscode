@@ -1,0 +1,22 @@
+{
+  "name": "rscode-window-refresh",
+  "publisher": "aerospark",
+  "version": "1.0.0",
+  "displayName": "AeroSpark RSCode Window Refresh",
+  "description": "Restores Windows redraw on RSCode 1.151.0.3 by opening and closing one dedicated startup window.",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": true
+    }
+  }
+}
